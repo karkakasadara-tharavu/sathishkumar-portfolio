@@ -4,8 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Sathishkumar Arumugasami — Data Platform Lead & Enterprise Data Architect. Apache Iceberg, Databricks Genie, Snowflake Horizon, Microsoft Fabric & Power BI.">
-  <title>Sathishkumar Arumugasami — Data Platform Lead &amp; Enterprise Data Architect</title>
+  <meta name="description" content="Sathishkumar Arumugasami — Data Platform Lead & Enterprise Data Architect. Chennai to Buenos Aires and back. Open-table lakehouses, Databricks Genie governance, and legacy BI modernization.">
+  <title>Sathishkumar Arumugasami — Data Architect &amp; Platform Lead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,201 +16,550 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">Sathishkumar Arumugasami</a>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span class="brand-text">
+          <strong>Sathishkumar Arumugasami</strong>
+          <small>karkakasadara · tharavu</small>
+        </span>
+      </a>
       <nav aria-label="Primary navigation">
         <ul class="nav-list">
-          <li><a href="#blueprints">Blueprints</a></li>
-          <li><a href="#case-studies">Case Studies</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#credentials">Credentials</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#diagrams">Diagrams</a></li>
+          <li><a href="#blueprints">Repos</a></li>
+          <li><a href="#field-notes">Principles</a></li>
+          <li><a href="#journey">Journey</a></li>
         </ul>
       </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">Theme</span>
+      </button>
     </div>
   </header>
 
-  <main id="main-content" class="container">
-    <section id="top" class="hero" aria-labelledby="hero-heading">
-      <p class="eyebrow">Data Platform Lead &amp; Enterprise Data Architect · Chennai, India</p>
-      <h1 id="hero-heading">Designing governed open-table lakehouses, production GenAI analytics, and modern BI platforms.</h1>
-      <p class="lead">
-        Over a decade of hands-on platform engineering and data architecture across retail, legal tech, real estate, and telecommunications—with international delivery experience in India and Argentina. Focused on open standards (Apache Iceberg), zero-copy multi-engine governance across Snowflake and Databricks, and rationalizing legacy BI estates into Power BI and Microsoft Fabric.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/karkakasadara-tharavu" target="_blank" rel="noopener noreferrer">GitHub Blueprints</a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/sathishkumar-arumugasami/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-        <a class="btn btn-secondary" href="#blueprints">Explore Architecture Repos</a>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="pillars-heading">
-      <h2 id="pillars-heading">Core Architecture Focus</h2>
-      <div class="grid-2">
-        <article class="card">
-          <h3>Cross-Engine Open Table Lakehouses</h3>
-          <p>Sharing Apache Iceberg tables across Snowflake Horizon and Databricks Unity Catalog with zero storage duplication, clear write ownership, and synchronized row/column security.</p>
-        </article>
-        <article class="card">
-          <h3>Enterprise GenAI Analytics &amp; CI/CD</h3>
-          <p>Productionizing Databricks AI/BI Genie spaces using Declarative Automation Bundles (DABs), Service Principal OIDC workflows, curated Gold semantics, and benchmark quality gates.</p>
-        </article>
-        <article class="card">
-          <h3>Legacy BI Modernization</h3>
-          <p>Migrating complex MicroStrategy reports/documents and IBM Cognos estates into governed Power BI semantic models, Fabric Direct Lake, PBIP/TMDL source control, and automated parity checks.</p>
-        </article>
-        <article class="card">
-          <h3>Platform Engineering &amp; Automation</h3>
-          <p>Building reusable Python/PySpark platform utilities, Docker/Kubernetes containerized workloads, and multi-tenant Azure DevOps CI/CD pipelines that cut onboarding from days to under 30 minutes.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="blueprints" class="section" aria-labelledby="blueprints-heading">
-      <div class="section-head">
-        <h2 id="blueprints-heading">Public Architecture Blueprints</h2>
-        <p class="muted">Sanitized, reference-grade repositories backed by official Databricks, Snowflake, and Microsoft Learn standards.</p>
-      </div>
-      <div class="grid-2">
-        <article class="card repo-card">
-          <div class="repo-meta">Snowflake · Databricks · Apache Iceberg</div>
-          <h3><a href="https://github.com/karkakasadara-tharavu/iceberg-snowflake-databricks-blueprint" target="_blank" rel="noopener noreferrer">iceberg-snowflake-databricks-blueprint</a></h3>
-          <p>Zero-copy cross-engine Iceberg reference architecture with 4 ADRs, Snowflake External Volume &amp; REST Catalog Integration DDL, Databricks Foreign Catalog setup, and dual-boundary governance patterns.</p>
-        </article>
-
-        <article class="card repo-card">
-          <div class="repo-meta">Databricks Genie · DABs · Python CI/CD</div>
-          <h3><a href="https://github.com/karkakasadara-tharavu/databricks-genie-cicd-guardrails" target="_blank" rel="noopener noreferrer">databricks-genie-cicd-guardrails</a></h3>
-          <p>Declarative Automation Bundle templates, an executable Python pre-flight governance validator, Service Principal OIDC GitHub Actions pipeline, and benchmark/drift-control playbooks.</p>
-        </article>
-
-        <article class="card repo-card">
-          <div class="repo-meta">Mosaic AI · Cortex · ISO/IEC 42001</div>
-          <h3><a href="https://github.com/karkakasadara-tharavu/enterprise-ai-data-principles" target="_blank" rel="noopener noreferrer">enterprise-ai-data-principles</a></h3>
-          <p>Foundational principles for adopting AI safely on enterprise lakehouses: proximity of governance, AI Gateways, BI vs. GenAI vs. Agent decision matrix, spend caps, and a 20-point ARB checklist.</p>
-        </article>
-
-        <article class="card repo-card">
-          <div class="repo-meta">Power BI · Fabric Direct Lake · TMDL</div>
-          <h3><a href="https://github.com/karkakasadara-tharavu/prism-bi-migration-playbook" target="_blank" rel="noopener noreferrer">prism-bi-migration-playbook</a></h3>
-          <p>PRISM 5-stage BI modernization framework and SAA 4-layer data assurance model for migrating MicroStrategy &amp; Cognos estates to Power BI Direct Lake with PBIP/TMDL CI/CD.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="case-studies" class="section" aria-labelledby="cases-heading">
-      <div class="section-head">
-        <h2 id="cases-heading">Selected Architecture Case Studies</h2>
-        <p class="muted">Expand each case study for architectural context, trade-offs, and engineering patterns.</p>
-      </div>
-
-      <div class="accordion">
-        <details name="case-study" open>
-          <summary>Zero-Copy Cross-Engine Analytics with Apache Iceberg (Snowflake &amp; Databricks)</summary>
-          <div class="details-body">
-            <p><strong>Challenge:</strong> Supporting analytics and GenAI workloads in Databricks over enterprise Gold datasets owned in Snowflake without duplicating storage or incurring double compute billing via JDBC pushdown.</p>
-            <p><strong>Architecture:</strong> Standardized shared Gold tables on Apache Iceberg in cloud object storage, federated metadata into Databricks Unity Catalog via Snowflake Horizon REST, enforced single-writer ownership, and mirrored Row Filters and Column Masks on curated Gold views prior to Genie exposure.</p>
-            <p><strong>Outcome:</strong> Engine-agnostic portability across warehouses, zero data copy overhead, and auditable governance boundaries across both platforms.</p>
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="top" class="hero-band">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Chennai, India · 10+ Years in Data · Former Buenos Aires Expat</p>
+          <h1>I build data platforms that teams actually trust at 9 AM on a Monday.</h1>
+          <p class="hero-lead">
+            Started my career untangling telecom switch feeds at 2 AM and writing self-healing PL/SQL so the on-call phone would stop ringing. Today, I lead enterprise data platforms—sharing <strong>Apache Iceberg</strong> across <strong>Snowflake and Databricks</strong> without copying a byte, putting real CI/CD guardrails around <strong>Databricks Genie</strong>, and retiring decade-old MicroStrategy &amp; Cognos estates into clean <strong>Power BI &amp; Fabric</strong> semantic models.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#diagrams">Inspect the Architecture Diagrams ↓</a>
+            <a class="btn btn-ghost" href="https://github.com/karkakasadara-tharavu" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sathishkumar-arumugasami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
-        </details>
-
-        <details name="case-study">
-          <summary>Productionizing Enterprise Databricks Genie Spaces with CI/CD Guardrails</summary>
-          <div class="details-body">
-            <p><strong>Challenge:</strong> Enabling multiple domain teams to build conversational analytics on Databricks Genie without hardcoded dev catalogs, conflicting free-text prompts, or unmanaged production access.</p>
-            <p><strong>Architecture:</strong> Established platform standards separating data-pipeline bundles from Genie Declarative Automation Bundles, enforced a strict context hierarchy (Unity Catalog metadata → Gold views → SQL expressions → minimal text rules), automated pre-flight validation, and gated releases on unseen benchmark suites.</p>
-            <p><strong>Outcome:</strong> Repeatable Dev → QA → Prod promotion via Service Principal OIDC, code-declared RBAC, and controlled UI-to-Git drift synchronization.</p>
-          </div>
-        </details>
-
-        <details name="case-study">
-          <summary>Multi-Tenant Microsoft Fabric Platform &amp; Reusable Python Automation</summary>
-          <div class="details-body">
-            <p><strong>Challenge:</strong> Provisioning isolated client analytics workspaces, Lakehouses, Direct Lake semantic models, and Row-Level Security consistently across multi-tenant enterprise deployments.</p>
-            <p><strong>Architecture:</strong> Built a 50+ module Python utility library (<code>FabricOperationsUtils</code>) using <code>sempy-labs</code> and Pydantic, centralized Delta Lake operational logging, and PowerShell-driven Azure DevOps pipelines with Key Vault integration and idempotent rollback gates.</p>
-            <p><strong>Outcome:</strong> Cut end-to-end client onboarding from multi-day manual setup to under 30 minutes while supporting 10–20 concurrent deployments with full audit trails.</p>
-          </div>
-        </details>
-
-        <details name="case-study">
-          <summary>Rationalizing Complex MicroStrategy &amp; Cognos Estates to Power BI</summary>
-          <div class="details-body">
-            <p><strong>Challenge:</strong> Migrating deeply layered legacy BI documents and reports without carrying over years of duplicated logic or eroding stakeholder trust in headline numbers.</p>
-            <p><strong>Architecture:</strong> Applied the PRISM methodology (Parse, Rationalize, Infer, Synthesize, Migrate) alongside 4-layer SAA reconciliation (Arrival, Schema, Quality, Volume) and PBIP/TMDL Git workflows.</p>
-            <p><strong>Outcome:</strong> Consolidated redundant reports into certified domain semantic models with verifiable KPI parity before business cutover.</p>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section id="experience" class="section" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Career Progression</h2>
-      <ol class="timeline">
-        <li>
-          <div class="timeline-header">
-            <h3>Staples GCC (Business Innovation Hub India)</h3>
-            <span class="period">Jul 2026 – Present · Chennai</span>
-          </div>
-          <p class="role">Senior Lead Data Engineer (Data Platform Lead)</p>
-          <p>Leading MicroStrategy-to-Power BI modernization, enterprise Databricks Genie platform standards &amp; CI/CD enablement, and shared Apache Iceberg architecture across Snowflake and Databricks.</p>
-        </li>
-        <li>
-          <div class="timeline-header">
-            <h3>Wolters Kluwer ELM Solutions</h3>
-            <span class="period">Apr 2023 – Jul 2026 · Chennai</span>
-          </div>
-          <p class="role">Senior Product Software Engineer / Lead Data Engineer &amp; Data Architect</p>
-          <p>Architected multi-tenant Microsoft Fabric Lakehouse &amp; Direct Lake platforms, authored the 50+ module <code>FabricOperationsUtils</code> Python library, containerized Pentaho/Cognos on Docker &amp; Kubernetes, and automated &lt;30-minute client onboarding pipelines.</p>
-        </li>
-        <li>
-          <div class="timeline-header">
-            <h3>Rialtes Technology Solutions</h3>
-            <span class="period">Nov 2020 – Apr 2023 · India (US Real Estate)</span>
-          </div>
-          <p class="role">Senior Managing Consultant — Data Engineering Lead</p>
-          <p>Led data engineering and KPI reporting across US real estate &amp; HUD-subsidized property platforms (Yardi, Tenmast, Bostonpost), including Sybase-to-SQL Server data migration.</p>
-        </li>
-        <li>
-          <div class="timeline-header">
-            <h3>Cognizant</h3>
-            <span class="period">Apr 2016 – Oct 2020 · India &amp; Buenos Aires, Argentina</span>
-          </div>
-          <p class="role">Associate / Programmer Analyst</p>
-          <p>Delivered telecom data warehousing (SSIS, T-SQL, PL/SQL, AWS) for TTEC and Comcast Xfinity Mobile—including 2 years onsite in Buenos Aires building self-healing PL/SQL audit automation.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="credentials" class="section" aria-labelledby="credentials-heading">
-      <h2 id="credentials-heading">Verified Credentials &amp; Background</h2>
-      <div class="grid-2">
-        <div class="card">
-          <h3>Active Certifications</h3>
-          <ul class="clean-list">
-            <li><strong>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</strong> — Valid through Jul 2027</li>
-            <li><strong>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</strong> — Valid through Aug 2027</li>
-            <li><strong>Anthropic Certified: Building with the Claude API</strong> — Jul 2026</li>
-            <li><strong>AWS Certified Cloud Practitioner</strong></li>
-          </ul>
         </div>
-        <div class="card">
-          <h3>Education &amp; Languages</h3>
-          <ul class="clean-list">
-            <li><strong>B.E., Electronics &amp; Communication Engineering</strong> — Anna University, Chennai</li>
-            <li><strong>Fluent:</strong> English, Tamil, Hindi, Spanish (lived &amp; worked in Buenos Aires)</li>
-            <li><strong>Community Teaching:</strong> <a href="https://github.com/karkakasadara-tharavu/zero-to-data-engineer" target="_blank" rel="noopener noreferrer">zero-to-data-engineer</a> &amp; <a href="https://github.com/karkakasadara-tharavu/AI4All" target="_blank" rel="noopener noreferrer">AI4All</a></li>
-          </ul>
+
+        <aside class="hero-card" aria-label="Quick profile dossier">
+          <div class="dossier-head">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Currently · Data Platform Lead @ Staples GCC</span>
+          </div>
+          <dl class="dossier-facts">
+            <div>
+              <dt>Philosophy</dt>
+              <dd><em>“Karka Kasadara”</em> — learn faultlessly, then stand by what you build.</dd>
+            </div>
+            <div>
+              <dt>Daily Stack</dt>
+              <dd>Databricks (Genie, UC) · Snowflake (Horizon) · Apache Iceberg · Fabric · Power BI</dd>
+            </div>
+            <div>
+              <dt>Global Stint</dt>
+              <dd>2 years living &amp; delivering onsite in <strong>Buenos Aires, Argentina</strong> (fluent in Spanish).</dd>
+            </div>
+            <div>
+              <dt>Active Certs</dt>
+              <dd>Microsoft DP-600 · PL-300 (valid 2027) · Anthropic Claude API · AWS CCP</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HUMAN STORY -->
+    <section id="story" class="section">
+      <div class="container story-grid">
+        <div class="story-intro">
+          <p class="section-tag">01 / The Human Behind the Architecture</p>
+          <h2>Why my GitHub is called <em>karkakasadara-tharavu</em></h2>
+          <p>
+            In classical Tamil literature (<em>Thirukkural</em>), <strong>Karka Kasadara</strong> means <em>“learn without flaws, and live by what you have learned.”</em> <strong>Tharavu</strong> means data.
+          </p>
+          <p>
+            That phrase stuck with me because most enterprise data problems aren’t caused by missing tools—they’re caused by half-understood foundations. Copy-pasted pipelines, unowned tables, BI reports nobody trusts, and AI assistants wired straight onto messy raw schemas.
+          </p>
+          <p>
+            Living in <strong>Buenos Aires</strong> for two years taught me something no textbook covers: architecture only works when real people across languages, time zones, and business teams can actually operate it without a hero stepping in every Friday night.
+          </p>
         </div>
+
+        <div class="war-stories">
+          <article class="note-card">
+            <span class="note-num">War Story 01</span>
+            <h3>The 2 AM Switch Pipeline</h3>
+            <p>Early in my career on a global telecom account, half-hour switch aggregates silently drifted from daily tables. Instead of manually re-running jobs every morning, I built a dynamic PL/SQL audit engine that detected discrepancies across layers and self-healed the failed loads before executives opened their dashboards.</p>
+          </article>
+          <article class="note-card">
+            <span class="note-num">War Story 02</span>
+            <h3>Days of Onboarding → Under 30 Minutes</h3>
+            <p>At Wolters Kluwer, spinning up isolated multi-tenant analytics workspaces took manual checklists and crossed fingers. Building a 50+ module Python utility library (<code>FabricOperationsUtils</code>) and idempotent Azure DevOps pipelines turned onboarding into a repeatable sub-30-minute run.</p>
+          </article>
+          <article class="note-card">
+            <span class="note-num">War Story 03</span>
+            <h3>Teaching What I Wish I Had</h3>
+            <p>I still remember how intimidating data engineering felt at the start. That’s why I maintain free open-source learning tracks (<a href="https://github.com/karkakasadara-tharavu/zero-to-data-engineer" target="_blank" rel="noopener noreferrer">zero-to-data-engineer</a> and <a href="https://github.com/karkakasadara-tharavu/AI4All" target="_blank" rel="noopener noreferrer">AI4All</a>) alongside my architecture repos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ARCHITECTURE FLOWCHARTS -->
+    <section id="diagrams" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">02 / Live Architecture Blueprints</p>
+          <h2>How the systems actually fit together</h2>
+          <p class="section-sub">Switch between the three reference architectures below. Click any highlighted node to inspect the design trade-offs and governance rules behind it.</p>
+        </div>
+
+        <div class="diagram-tabs" role="tablist" aria-label="Architecture blueprints">
+          <button type="button" role="tab" class="tab-btn is-active" id="tab-iceberg" aria-selected="true" aria-controls="panel-iceberg">
+            01 · Iceberg: Snowflake ↔ Databricks
+          </button>
+          <button type="button" role="tab" class="tab-btn" id="tab-genie" aria-selected="false" aria-controls="panel-genie">
+            02 · Databricks Genie CI/CD
+          </button>
+          <button type="button" role="tab" class="tab-btn" id="tab-prism" aria-selected="false" aria-controls="panel-prism">
+            03 · PRISM BI Migration &amp; SAA
+          </button>
+        </div>
+
+        <!-- PANEL 1: ICEBERG -->
+        <div id="panel-iceberg" class="diagram-panel" role="tabpanel" aria-labelledby="tab-iceberg">
+          <div class="diagram-stage">
+            <svg viewBox="0 0 920 410" class="arch-svg" role="img" aria-label="Flowchart showing zero-copy Apache Iceberg table sharing between Snowflake Horizon and Databricks Unity Catalog">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-head"></path>
+                </marker>
+                <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-accent-head"></path>
+                </marker>
+              </defs>
+
+              <!-- Zones -->
+              <rect x="18" y="18" width="280" height="235" rx="12" class="svg-zone"></rect>
+              <text x="34" y="42" class="svg-zone-label">SNOWFLAKE (WRITE OWNER)</text>
+
+              <rect x="330" y="18" width="260" height="115" rx="12" class="svg-zone svg-zone-accent"></rect>
+              <text x="346" y="42" class="svg-zone-label">OPEN METADATA BRIDGE</text>
+
+              <rect x="622" y="18" width="280" height="235" rx="12" class="svg-zone"></rect>
+              <text x="638" y="42" class="svg-zone-label">DATABRICKS (READ &amp; AI)</text>
+
+              <rect x="180" y="285" width="560" height="106" rx="12" class="svg-zone svg-zone-storage"></rect>
+              <text x="196" y="309" class="svg-zone-label">ENTERPRISE CLOUD OBJECT STORAGE (ADLS GEN2 / S3 / GCS)</text>
+
+              <!-- Nodes -->
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="sf-wh">
+                <rect x="36" y="60" width="244" height="64" rx="8" class="node-box"></rect>
+                <text x="52" y="86" class="node-title">Snowflake Warehouses</text>
+                <text x="52" y="106" class="node-sub">Single writer · DDL/DML · Compaction</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="sf-horizon">
+                <rect x="36" y="148" width="244" height="82" rx="8" class="node-box"></rect>
+                <text x="52" y="174" class="node-title">Snowflake Horizon Catalog</text>
+                <text x="52" y="194" class="node-sub">Native masking &amp; row access policies</text>
+                <text x="52" y="212" class="node-sub">Exposes Iceberg REST Catalog API</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="rest-api">
+                <rect x="348" y="56" width="224" height="60" rx="8" class="node-box node-box-accent"></rect>
+                <text x="364" y="82" class="node-title">Iceberg REST / Polaris</text>
+                <text x="364" y="101" class="node-sub">Metadata-only federation (No JDBC)</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="db-uc">
+                <rect x="640" y="60" width="244" height="82" rx="8" class="node-box"></rect>
+                <text x="656" y="86" class="node-title">Unity Catalog Foreign Catalog</text>
+                <text x="656" y="106" class="node-sub">Curated Gold Views · Row Filters</text>
+                <text x="656" y="124" class="node-sub">Mirrored Column Masks &amp; Audit</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="db-genie">
+                <rect x="640" y="164" width="244" height="66" rx="8" class="node-box"></rect>
+                <text x="656" y="190" class="node-title">AI/BI Genie &amp; Serverless SQL</text>
+                <text x="656" y="210" class="node-sub">Queries curated views only · Zero copy</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="iceberg" data-node="iceberg-store">
+                <rect x="200" y="320" width="520" height="54" rx="8" class="node-box node-box-storage"></rect>
+                <text x="218" y="344" class="node-title">Apache Iceberg Tables (Parquet Data + Manifest/Snapshot JSON)</text>
+                <text x="218" y="362" class="node-sub">Zero storage duplication · Same cloud region · No direct end-user IAM</text>
+              </g>
+
+              <!-- Arrows -->
+              <path d="M 158 124 L 158 148" class="flow-line" marker-end="url(#arrow)"></path>
+              <path d="M 280 185 C 318 185, 318 86, 348 86" class="flow-line flow-animated" marker-end="url(#arrow-accent)"></path>
+              <path d="M 572 86 L 640 86" class="flow-line flow-animated" marker-end="url(#arrow-accent)"></path>
+              <path d="M 762 142 L 762 164" class="flow-line" marker-end="url(#arrow)"></path>
+
+              <!-- Direct Storage Arrows -->
+              <path d="M 158 230 L 158 347 L 200 347" class="flow-line" marker-end="url(#arrow)"></path>
+              <text x="34" y="326" class="svg-edge-label">Read / Write Iceberg</text>
+
+              <path d="M 762 230 L 762 347 L 720 347" class="flow-line flow-animated" marker-end="url(#arrow-accent)"></path>
+              <text x="748" y="294" class="svg-edge-label">Direct Parquet Read</text>
+              <text x="748" y="310" class="svg-edge-label">(Zero SF Compute)</text>
+            </svg>
+          </div>
+          <div class="diagram-inspector" id="inspector-iceberg" aria-live="polite">
+            <span class="inspector-badge">Click any node in the diagram</span>
+            <p><strong>Core Architectural Decision:</strong> Catalog Federation fetches Iceberg metadata via Snowflake Horizon REST and reads Parquet directly from object storage using Databricks compute—eliminating double compute billing and storage copies, while mirroring Row Filters &amp; Column Masks inside Unity Catalog.</p>
+          </div>
+        </div>
+
+        <!-- PANEL 2: GENIE CI/CD -->
+        <div id="panel-genie" class="diagram-panel" role="tabpanel" aria-labelledby="tab-genie" hidden>
+          <div class="diagram-stage">
+            <svg viewBox="0 0 920 360" class="arch-svg" role="img" aria-label="Flowchart showing Databricks Genie Space CI/CD promotion pipeline with pre-flight validation and OIDC">
+              <defs>
+                <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-head"></path>
+                </marker>
+                <marker id="arrow2-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-accent-head"></path>
+                </marker>
+              </defs>
+
+              <!-- Pipeline Track -->
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="sandbox">
+                <rect x="24" y="48" width="185" height="82" rx="8" class="node-box"></rect>
+                <text x="38" y="74" class="node-title">1. Dev Sandbox UI</text>
+                <text x="38" y="94" class="node-sub">Domain analysts tune</text>
+                <text x="38" y="112" class="node-sub">bundle generate sync</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="git-pr">
+                <rect x="250" y="48" width="195" height="82" rx="8" class="node-box"></rect>
+                <text x="264" y="74" class="node-title">2. Git + DABs Bundle</text>
+                <text x="264" y="94" class="node-sub">.geniespace.json +</text>
+                <text x="264" y="112" class="node-sub">${CATALOG_NAME} tokens</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="validator">
+                <rect x="486" y="48" width="195" height="82" rx="8" class="node-box node-box-accent"></rect>
+                <text x="500" y="74" class="node-title">3. Pre-Flight Gate</text>
+                <text x="500" y="94" class="node-sub">≤8 Gold views · No PII</text>
+                <text x="500" y="112" class="node-sub">Unseen benchmarks</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="oidc-prod">
+                <rect x="720" y="48" width="176" height="82" rx="8" class="node-box node-box-storage"></rect>
+                <text x="734" y="74" class="node-title">4. QA → Prod OIDC</text>
+                <text x="734" y="94" class="node-sub">Service Principal</text>
+                <text x="734" y="112" class="node-sub">CAN_RUN locked RBAC</text>
+              </g>
+
+              <!-- Context Hierarchy Strip -->
+              <rect x="24" y="184" width="872" height="148" rx="12" class="svg-zone"></rect>
+              <text x="42" y="210" class="svg-zone-label">CONTEXT HIERARCHY (STRICT ORDER OF PRECEDENCE — AVOID PROMPT BLOAT)</text>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="ctx-1">
+                <rect x="44" y="228" width="190" height="82" rx="8" class="node-box"></rect>
+                <text x="58" y="254" class="node-title">Layer 1 · UC Metadata</text>
+                <text x="58" y="274" class="node-sub">Column comments,</text>
+                <text x="58" y="292" class="node-sub">PK/FK &amp; synonyms</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="ctx-2">
+                <rect x="258" y="228" width="190" height="82" rx="8" class="node-box"></rect>
+                <text x="272" y="254" class="node-title">Layer 2 · Gold Views</text>
+                <text x="272" y="274" class="node-sub">Pre-joined schemas &amp;</text>
+                <text x="272" y="292" class="node-sub">fiscal calendar flags</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="ctx-3">
+                <rect x="472" y="228" width="190" height="82" rx="8" class="node-box"></rect>
+                <text x="486" y="254" class="node-title">Layer 3 · Certified SQL</text>
+                <text x="486" y="274" class="node-sub">Canonical KPIs &amp;</text>
+                <text x="486" y="292" class="node-sub">example SQL queries</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="genie" data-node="ctx-4">
+                <rect x="686" y="228" width="190" height="82" rx="8" class="node-box"></rect>
+                <text x="700" y="254" class="node-title">Layer 4 · Text Rules</text>
+                <text x="700" y="274" class="node-sub">Last resort only</text>
+                <text x="700" y="292" class="node-sub">(max 10 crisp rules)</text>
+              </g>
+
+              <!-- Arrows -->
+              <path d="M 209 89 L 250 89" class="flow-line flow-animated" marker-end="url(#arrow2-accent)"></path>
+              <path d="M 445 89 L 486 89" class="flow-line flow-animated" marker-end="url(#arrow2-accent)"></path>
+              <path d="M 681 89 L 720 89" class="flow-line flow-animated" marker-end="url(#arrow2-accent)"></path>
+              <path d="M 234 269 L 258 269" class="flow-line" marker-end="url(#arrow2)"></path>
+              <path d="M 448 269 L 472 269" class="flow-line" marker-end="url(#arrow2)"></path>
+              <path d="M 662 269 L 686 269" class="flow-line" marker-end="url(#arrow2)"></path>
+            </svg>
+          </div>
+          <div class="diagram-inspector" id="inspector-genie" aria-live="polite">
+            <span class="inspector-badge">Click any node in the diagram</span>
+            <p><strong>Core Architectural Decision:</strong> Decouple Genie bundles from data-pipeline bundles so Gold views exist before Genie validates metadata, block hardcoded catalogs with <code>validate_genie_bundle.py</code>, and keep benchmark questions strictly separate from example SQL.</p>
+          </div>
+        </div>
+
+        <!-- PANEL 3: PRISM + SAA -->
+        <div id="panel-prism" class="diagram-panel" role="tabpanel" aria-labelledby="tab-prism" hidden>
+          <div class="diagram-stage">
+            <svg viewBox="0 0 920 360" class="arch-svg" role="img" aria-label="Flowchart showing PRISM 5-stage legacy BI migration to Power BI Direct Lake with SAA 4-layer data assurance">
+              <defs>
+                <marker id="arrow3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-head"></path>
+                </marker>
+                <marker id="arrow3-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-accent-head"></path>
+                </marker>
+              </defs>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="p-parse">
+                <rect x="20" y="48" width="156" height="84" rx="8" class="node-box"></rect>
+                <text x="34" y="74" class="node-title">P · Parse</text>
+                <text x="34" y="94" class="node-sub">MSTR docs &amp;</text>
+                <text x="34" y="112" class="node-sub">Cognos FM lineage</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="p-rat">
+                <rect x="202" y="48" width="156" height="84" rx="8" class="node-box node-box-accent"></rect>
+                <text x="216" y="74" class="node-title">R · Rationalize</text>
+                <text x="216" y="94" class="node-sub">Retire 40–60%</text>
+                <text x="216" y="112" class="node-sub">dead/dup reports</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="p-infer">
+                <rect x="384" y="48" width="156" height="84" rx="8" class="node-box"></rect>
+                <text x="398" y="74" class="node-title">I · Infer</text>
+                <text x="398" y="94" class="node-sub">Star grain, RLS</text>
+                <text x="398" y="112" class="node-sub">&amp; canonical KPIs</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="p-synth">
+                <rect x="566" y="48" width="156" height="84" rx="8" class="node-box"></rect>
+                <text x="580" y="74" class="node-title">S · Synthesize</text>
+                <text x="580" y="94" class="node-sub">PBIP + TMDL</text>
+                <text x="580" y="112" class="node-sub">Direct Lake M-rules</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="p-mig">
+                <rect x="748" y="48" width="152" height="84" rx="8" class="node-box node-box-storage"></rect>
+                <text x="762" y="74" class="node-title">M · Migrate</text>
+                <text x="762" y="94" class="node-sub">Parallel parity</text>
+                <text x="762" y="112" class="node-sub">&lt;0.01% variance</text>
+              </g>
+
+              <!-- SAA 4-Layer Strip -->
+              <rect x="20" y="184" width="880" height="148" rx="12" class="svg-zone svg-zone-storage"></rect>
+              <text x="38" y="210" class="svg-zone-label">SAA — SOURCE-TO-ANALYTICS ASSURANCE (AUTOMATED 4-LAYER QUALITY GATE)</text>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="saa-1">
+                <rect x="40" y="228" width="194" height="82" rx="8" class="node-box"></rect>
+                <text x="54" y="254" class="node-title">1. Arrival</text>
+                <text x="54" y="274" class="node-sub">SLA window &amp;</text>
+                <text x="54" y="292" class="node-sub">non-zero payload</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="saa-2">
+                <rect x="256" y="228" width="194" height="82" rx="8" class="node-box"></rect>
+                <text x="270" y="254" class="node-title">2. Schema</text>
+                <text x="270" y="274" class="node-sub">Rename detection &amp;</text>
+                <text x="270" y="292" class="node-sub">contract parity</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="saa-3">
+                <rect x="472" y="228" width="194" height="82" rx="8" class="node-box"></rect>
+                <text x="486" y="254" class="node-title">3. Quality</text>
+                <text x="486" y="274" class="node-sub">Null/key rules →</text>
+                <text x="486" y="292" class="node-sub">Quarantine + Audit</text>
+              </g>
+
+              <g class="svg-node" tabindex="0" role="button" data-diagram="prism" data-node="saa-4">
+                <rect x="688" y="228" width="194" height="82" rx="8" class="node-box"></rect>
+                <text x="702" y="254" class="node-title">4. Volume &amp; Parity</text>
+                <text x="702" y="274" class="node-sub">Row bands + Legacy</text>
+                <text x="702" y="292" class="node-sub">vs Power BI KPI check</text>
+              </g>
+
+              <!-- Arrows -->
+              <path d="M 176 90 L 202 90" class="flow-line flow-animated" marker-end="url(#arrow3-accent)"></path>
+              <path d="M 358 90 L 384 90" class="flow-line flow-animated" marker-end="url(#arrow3-accent)"></path>
+              <path d="M 540 90 L 566 90" class="flow-line flow-animated" marker-end="url(#arrow3-accent)"></path>
+              <path d="M 722 90 L 748 90" class="flow-line flow-animated" marker-end="url(#arrow3-accent)"></path>
+              <path d="M 234 269 L 256 269" class="flow-line" marker-end="url(#arrow3)"></path>
+              <path d="M 450 269 L 472 269" class="flow-line" marker-end="url(#arrow3)"></path>
+              <path d="M 666 269 L 688 269" class="flow-line" marker-end="url(#arrow3)"></path>
+            </svg>
+          </div>
+          <div class="diagram-inspector" id="inspector-prism" aria-live="polite">
+            <span class="inspector-badge">Click any node in the diagram</span>
+            <p><strong>Core Architectural Decision:</strong> Never lift-and-shift legacy BI clutter 1-to-1. Retire unused reports first, author Direct Lake models in PBIP/TMDL with M-parameter environment rebinding, and prove KPI parity through SAA before cutover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN REPOSITORIES -->
+    <section id="blueprints" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">03 / Public Engineering Repos</p>
+          <h2>Don’t take my resume’s word for it — read the blueprints</h2>
+          <p class="section-sub">Every repository below is sanitized of employer IP and built directly against official Databricks, Snowflake, and Microsoft Learn standards.</p>
+        </div>
+
+        <div class="repo-grid">
+          <article class="repo-card">
+            <span class="repo-tag">Apache Iceberg · Snowflake · Databricks</span>
+            <h3><a href="https://github.com/karkakasadara-tharavu/iceberg-snowflake-databricks-blueprint" target="_blank" rel="noopener noreferrer">iceberg-snowflake-databricks-blueprint ↗</a></h3>
+            <p>4 Architecture Decision Records, Snowflake External Volume &amp; REST Catalog Integration DDL, Databricks Foreign Catalog SQL, mirrored Row Filters/Masks, and an operational checklist.</p>
+          </article>
+
+          <article class="repo-card">
+            <span class="repo-tag">Databricks Genie · DABs · Python</span>
+            <h3><a href="https://github.com/karkakasadara-tharavu/databricks-genie-cicd-guardrails" target="_blank" rel="noopener noreferrer">databricks-genie-cicd-guardrails ↗</a></h3>
+            <p>Declarative Automation Bundle config (`dev`/`qa`/`prod`), a working Python pre-flight validator script, Service Principal OIDC GitHub Actions workflow, and benchmark hygiene guide.</p>
+          </article>
+
+          <article class="repo-card">
+            <span class="repo-tag">Enterprise AI · Mosaic AI · Cortex</span>
+            <h3><a href="https://github.com/karkakasadara-tharavu/enterprise-ai-data-principles" target="_blank" rel="noopener noreferrer">enterprise-ai-data-principles ↗</a></h3>
+            <p>The 7 non-negotiable rules for AI on lakehouses: proximity of governance, BI vs. GenAI vs. Agent decision matrix, spend caps, 10 anti-patterns, and a 20-point ARB sign-off checklist.</p>
+          </article>
+
+          <article class="repo-card">
+            <span class="repo-tag">Power BI · Fabric Direct Lake · TMDL</span>
+            <h3><a href="https://github.com/karkakasadara-tharavu/prism-bi-migration-playbook" target="_blank" rel="noopener noreferrer">prism-bi-migration-playbook ↗</a></h3>
+            <p>PRISM 5-stage MicroStrategy &amp; Cognos modernization playbook, SAA 4-layer data assurance model, Direct Lake rebinding patterns, and a ready-to-use complexity scoring CSV.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIELD NOTES / PRINCIPLES -->
+    <section id="field-notes" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">04 / Field Notes</p>
+          <h2>Five opinions earned the hard way</h2>
+        </div>
+
+        <ol class="principles-list">
+          <li>
+            <strong>AI failures are almost always data failures in disguise.</strong>
+            <span>If your Gold layer has cryptic column names and conflicting definitions of “revenue,” no prompt engineering on earth will save a conversational agent.</span>
+          </li>
+          <li>
+            <strong>Governance must live next to the data, never in a system prompt.</strong>
+            <span>Telling an LLM “don’t show PII to unauthorized users” is not security. Enforce Row Filters and Dynamic Masking natively in Unity Catalog and Snowflake Horizon before rows ever reach context.</span>
+          </li>
+          <li>
+            <strong>Don’t use an AI agent where a Power BI semantic model is faster and 100% deterministic.</strong>
+            <span>Executive financials belong in governed semantic models; conversational AI belongs on ad-hoc exploration over curated views.</span>
+          </li>
+          <li>
+            <strong>Open table formats are insurance against platform lock-in.</strong>
+            <span>Keeping Gold assets in Apache Iceberg means compute engines can evolve without forcing multi-year re-platforming projects.</span>
+          </li>
+          <li>
+            <strong>Good platform engineering makes the safe path the easiest path.</strong>
+            <span>Domain teams don’t bypass governance out of malice—they bypass it when onboarding takes three weeks. Automate the guardrails so shipping safely takes 30 minutes.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- JOURNEY & CREDENTIALS -->
+    <section id="journey" class="section">
+      <div class="container journey-grid">
+        <div>
+          <p class="section-tag">05 / Career Journey</p>
+          <h2>Ten years across four industries &amp; two continents</h2>
+          <ol class="timeline">
+            <li>
+              <span class="time">Jul 2026 – Present · Chennai</span>
+              <h3>Staples GCC (Business Innovation Hub India)</h3>
+              <p class="role">Senior Lead Data Engineer (Data Platform Lead)</p>
+              <p>Leading MSTR → Power BI modernization, Databricks Genie governance &amp; CI/CD enablement, and shared Apache Iceberg architecture across Snowflake and Databricks.</p>
+            </li>
+            <li>
+              <span class="time">Apr 2023 – Jul 2026 · Chennai</span>
+              <h3>Wolters Kluwer ELM Solutions</h3>
+              <p class="role">Senior Product Software Engineer / Lead Data Engineer &amp; Data Architect</p>
+              <p>Architected multi-tenant Microsoft Fabric Lakehouse &amp; Direct Lake platforms, authored the 50+ module <code>FabricOperationsUtils</code> Python library, and containerized Pentaho/Cognos on Docker &amp; Kubernetes.</p>
+            </li>
+            <li>
+              <span class="time">Nov 2020 – Apr 2023 · US Real Estate</span>
+              <h3>Rialtes Technology Solutions</h3>
+              <p class="role">Senior Managing Consultant — Data Engineering Lead</p>
+              <p>Led data engineering and KPI reporting across US real estate &amp; HUD-subsidized property platforms (Yardi, Tenmast, Bostonpost), including Sybase-to-SQL Server migration.</p>
+            </li>
+            <li>
+              <span class="time">Apr 2016 – Oct 2020 · India &amp; Buenos Aires, Argentina</span>
+              <h3>Cognizant</h3>
+              <p class="role">Associate / Programmer Analyst</p>
+              <p>Telecom warehousing (TTEC &amp; Comcast Xfinity Mobile) on SSIS, PL/SQL, SQL Server, and AWS—including 2 years onsite in Buenos Aires building self-healing audit automation.</p>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="credentials-box">
+          <p class="section-tag">Verified Credentials</p>
+          <ul class="cred-list">
+            <li>
+              <strong>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</strong>
+              <span>Valid through July 2027</span>
+            </li>
+            <li>
+              <strong>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</strong>
+              <span>Valid through August 2027</span>
+            </li>
+            <li>
+              <strong>Anthropic Certified: Building with the Claude API</strong>
+              <span>Earned July 2026</span>
+            </li>
+            <li>
+              <strong>AWS Certified Cloud Practitioner</strong>
+              <span>Earned March 2021</span>
+            </li>
+          </ul>
+
+          <div class="human-extras">
+            <p class="section-tag">Outside the Terminal</p>
+            <p><strong>Languages:</strong> English, Tamil, Hindi, Spanish (picked up living in Argentina), plus conversational French &amp; Bengali.</p>
+            <p><strong>Education:</strong> B.E., Electronics &amp; Communication Engineering — Anna University, Chennai.</p>
+            <p><strong>Open Teaching:</strong> <a href="https://github.com/karkakasadara-tharavu/zero-to-data-engineer" target="_blank" rel="noopener noreferrer">zero-to-data-engineer</a> · <a href="https://github.com/karkakasadara-tharavu/AI4All" target="_blank" rel="noopener noreferrer">AI4All</a></p>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Sathishkumar Arumugasami · Enterprise Data Architecture &amp; Platform Engineering</p>
-      <p class="footer-links">
+      <p>Built with plain HTML, CSS, and hand-crafted SVG diagrams — zero frameworks, deployed on Cloudflare.</p>
+      <div class="footer-links">
         <a href="https://github.com/karkakasadara-tharavu" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/sathishkumar-arumugasami/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </p>
+      </div>
     </div>
   </footer>
+
+  <script src="app.js" defer></script>
 </body>
 </html>

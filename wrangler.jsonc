@@ -1,5 +1,7 @@
 {
   "name": "sathishkumar-portfolio",
   "compatibility_date": "2026-12-30",
-  "pages_build_output_dir": "./public"
+  "assets": {
+    "directory": "./public"
+  }
 }
